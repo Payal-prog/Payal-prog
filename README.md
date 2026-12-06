@@ -1,30 +1,19 @@
 # Hi, I'm Payal 👋
 
-AWS Certified Solutions Architect Associate | Cloud & DevOps Engineer 
-
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF9900&vCenter=true&width=680&lines=AWS+Certified+Solutions+Architect+%E2%80%93+Associate;AWS+Cloud+%26+DevOps+Engineer;Serverless+%7C+Terraform+%7C+Docker+%7C+CI%2FCD" alt="Typing SVG" />
 </p>
 
 Cloud and DevOps Engineer with **4+ years of production IT operations experience** and hands-on AWS cloud engineering expertise. I build event-driven serverless architectures, reproducible Infrastructure as Code (IaC), and automated CI/CD pipelines focused on security, scalability, and high availability.
 
-- **Cloud & Serverless Architecture:** Designing resilient AWS workloads using Lambda, Step Functions (`waitForTaskToken`), DynamoDB (transactional writes), EventBridge, S3, Rekognition, API Gateway, IAM (least-privilege RBAC), VPC, and CloudWatch.
-- **DevOps, IaC & Automation:** Provisioning multi-environment infrastructure with Terraform and AWS SAM, containerizing workloads with Docker and Kubernetes, and automating deployments via GitHub Actions, Jenkins, Linux, and PowerShell.
-- **Production Operations Mindset:** Proven track record maintaining **99%+ uptime across 4,000+ live production systems** with automated telemetry alerting, incident triage, and disaster recovery.
+Most cloud engineers start from code and learn reliability later. I started in the trenches—spending **4+ years troubleshooting live incidents and sustaining 99%+ uptime across 4,000+ production systems**—and brought that battle-tested operational mindset into AWS cloud architecture and DevOps.
 
----
-
-### Featured Cloud & DevOps Projects
-- **Smart Leave & Absence Management Engine:** Event-driven HR leave workflow using AWS Step Functions, Lambda, DynamoDB conditional transactions, EventBridge cron rules, and SES notifications.
-- **Attendly — Serverless Facial Recognition Attendance Pipeline:** Contactless biometric attendance system built with Amazon Rekognition, S3 pre-signed URLs (1-hour TTL expiration), Lambda, DynamoDB, and API Gateway.
-- **Smart Employee Onboarding & Identity Service:** Automated provisioning and stakeholder notification pipeline orchestrated with AWS Step Functions, Lambda, SNS, and SES.
-- **DevBoard — Containerized CI/CD & DevSecOps Pipeline:** Automated build, containerization, and security scanning workflow powered by Docker and GitHub Actions.
-
----
+Today, I design event-driven serverless systems (`Lambda`, `Step Functions`, `DynamoDB`, `Cognito`), automate infrastructure with **Terraform** and **Docker**, and build CI/CD pipelines in **GitHub Actions** that ship safely without human babysitting.
 
 ## Certifications & AWS Technical Credentials
 - 🏆 **AWS Certified Solutions Architect – Associate**
 - 🏆 **CompTIA A+** *(Previously Certified)*
+- 🎓 **CompTIA Network+ & Security+ Certmaster Training**
 - 🎓 **Cisco Certified Network Associate (CCNA) Training**
 
 **AWS Partner & Technical Badges**
@@ -34,74 +23,65 @@ Cloud and DevOps Engineer with **4+ years of production IT operations experience
 - ☁️ **AWS Technical Essentials**
 - 🤖 **AWS Partner: Generative AI on AWS (Technical)**
 - 🤖 **AWS Partner: Agentic AI Essentials**
-## Technical Skills
 
-### Cloud & Infrastructure
-- AWS
-- VPC
-- EC2
-- Auto Scaling
-- Application Load Balancer
-- IAM
-- CloudWatch
-- SNS
-- Systems Manager
-- VPC Endpoints
-- KMS
+## 🚀 Featured Cloud & DevOps Projects
 
-### Infrastructure as Code
-- Terraform
+### ⚡ Serverless & Event-Driven AWS Systems
 
-### Containers & CI/CD
-- Docker
-- GitHub Actions
-- Docker Hub
+- **🆔 [Smart Employee Onboarding & Identity Service](https://github.com/Payal-prog)**  
+  `AWS Step Functions` · `Amazon Cognito` · `AWS Lambda` · `DynamoDB` · `API Gateway` · `S3 (SSE)` · `SNS` · `SES`  
+  End-to-end digital onboarding platform automating Cognito account provisioning, multi-stage Step Functions workflows (document collection, IT provisioning, policy sign-off), S3 server-side encrypted document validation, 24-hour SES reminder triggers, and a two-view S3 web portal.[cite: 4]
 
-### Operating Systems
-- Linux
-- Windows Server
+- **📅 [Smart Leave & Absence Management Engine](https://github.com/Payal-prog)**  
+  `AWS Step Functions` · `AWS Lambda` · `DynamoDB Transactions` · `EventBridge` · `IAM (RBAC)` · `SES` · `GitHub Actions`  
+  Event-driven HR leave orchestration engine using `waitForTaskToken` approvals, DynamoDB conditional transactions to prevent race conditions, multi-tier HR escalation, 48-hour timeout handling, and automated EventBridge carry-forward reporting.
 
-### Automation & Scripting
-- PowerShell
-- Bash
-- C#
-
-### Monitoring & Operations
-- CloudWatch
-- SNS
-- Log Analysis
-- Infrastructure Monitoring
-- Troubleshooting
+- **📸 [Attendly — Serverless Facial Recognition Attendance Pipeline](https://github.com/Payal-prog)**  
+  `Amazon Rekognition` · `AWS Lambda` · `S3 Pre-Signed URLs` · `DynamoDB` · `API Gateway` · `SES`  
+  Contactless biometric attendance microservice matching employee face captures via Amazon Rekognition, enforcing privacy with 1-hour S3 TTL expiration rules, and generating automated weekly analytics reports.
 
 ---
 
-## Featured Projects
+### 🏗️ Cloud Infrastructure, CI/CD & Automation
 
-### 🚀 Operations Automation Platform
-Production-used automation platform built with C#, PowerShell, Hyper-V, SSH, and Linux automation for infrastructure provisioning, diagnostics, and operational workflows.
+- **☁️ [AWS Docker CI/CD Platform (DevBoard)](https://github.com/Payal-prog/devboard)**  
+  `Docker` · `GitHub Actions` · `Terraform` · `AWS ALB` · `Auto Scaling` · `DevSecOps`  
+  Containerized CI/CD and DevSecOps delivery pipeline automating image builds, security scanning, and zero-downtime rolling deployments across AWS Application Load Balancers and Auto Scaling Groups.
 
-### ☁️ AWS Docker CI/CD Platform
-Implemented a Dockerized CI/CD pipeline on AWS using GitHub Actions, Terraform, ALB, Auto Scaling Groups, and rolling deployments.
+- **🔒 [Zero-Bastion Secure Private AWS Infrastructure](https://github.com/Payal-prog)**  
+  `Terraform` · `AWS VPC` · `Systems Manager (SSM)` · `VPC Endpoints` · `AWS KMS` · `VPC Flow Logs`  
+  Hardened private AWS network architecture eliminating public SSH/bastion exposure via Session Manager, PrivateLink VPC Endpoints, KMS encryption at rest, and centralized CloudWatch/VPC Flow Log auditing.
 
-### 🔒 Secure Private AWS Infrastructure
-Built a private AWS architecture using Session Manager, VPC Endpoints, KMS encryption, CloudWatch Logs, and VPC Flow Logs.
+- **🌐 [Highly Available Multi-AZ AWS Web Architecture](https://github.com/Payal-prog)**  
+  `Terraform` · `AWS VPC` · `NAT Gateway` · `Application Load Balancer` · `Launch Templates` · `Auto Scaling`  
+  Fault-tolerant, Infrastructure-as-Code web tier spanning isolated public/private subnets across multiple Availability Zones with automated horizontal scaling and self-healing health checks.
 
-### 📊 AWS Observability & Monitoring Platform
-Implemented CloudWatch dashboards, monitoring, alerting, and SNS notifications for production-style infrastructure visibility.
+- **📊 [AWS Observability & Monitoring Platform](https://github.com/Payal-prog)**  
+  `Amazon CloudWatch` · `Amazon SNS` · `Log Insights` · `Telemetry Alerting`  
+  Production-grade observability stack featuring custom CloudWatch metrics, real-time log analysis, threshold alarms, and automated SNS incident notifications.
 
-### 🌐 Highly Available AWS Web Architecture
-Provisioned a highly available AWS environment with private subnets, NAT Gateway, ALB, Launch Templates, and Auto Scaling using Terraform.
+- **⚙️ [Enterprise Operations Automation Platform](https://github.com/Payal-prog)**  
+  `C# (.NET / WinForms)` · `PowerShell` · `Microsoft Hyper-V` · `Linux` · `SSH`  
+  Production desktop automation suite streamlining virtualized server provisioning, diagnostics, and operational workflows—cutting deployment timelines by 50%.
+
+## 🛠️ Technical Skills
+
+- **☁️ Cloud Architecture & Compute:** AWS (`EC2`, `Auto Scaling`, `ALB`, `VPC`, `NAT Gateway`, `Systems Manager / SSM`, `VPC Endpoints`, `S3`)
+- **⚡ Serverless & Event-Driven Services:** `AWS Lambda`, `AWS Step Functions`, `Amazon DynamoDB`, `Amazon EventBridge`, `Amazon API Gateway`, `Amazon Rekognition`, `Amazon SNS`, `Amazon SES`
+- **🔐 Identity, Security & Governance:** `IAM (Least-Privilege RBAC)`, `Amazon Cognito`, `AWS KMS`, `Server-Side Encryption (SSE)`, `VPC Flow Logs`, `Security & Compliance Auditing`
+- **🏗️ Infrastructure as Code & Containers:** `Terraform`, `AWS SAM`, `Docker`, `Docker Hub`, `Kubernetes`, `Amazon ECS`
+- **🔄 CI/CD & DevSecOps:** `GitHub Actions`, `Jenkins`, `Automated Security Scanning`, `Rolling Deployments`
+- **💻 Operating Systems & Scripting:** `Linux (Ubuntu, Amazon Linux)`, `Windows Server`, `PowerShell`, `Bash`, `Python`, `C# (.NET / WinForms)`
+- **📊 Observability & Operations:** `Amazon CloudWatch (Dashboards, Alarms, Log Insights)`, `Incident Triage`, `Disaster Recovery`, `Infrastructure Monitoring`
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
-- Advanced Terraform
-- Docker & Containerization
-- Amazon ECS
-- DevOps Engineering
-- Cloud Architecture
-- Infrastructure Automation
+- **Multi-Account AWS Landing Zones & Governance** (`AWS Organizations`, `Control Tower`, `Service Control Policies`)
+- **Container Orchestration at Scale** (`Amazon EKS`, `Amazon ECS Fargate`, `Helm`)
+- **Advanced Infrastructure as Code & GitOps** (`Modular Terraform`, `ArgoCD`, `Policy as Code`)
+- **Cloud Security & FinOps Optimization** (`AWS Security Hub`, `GuardDuty`, `Cost Anomaly Detection`)
 
 ---
 
