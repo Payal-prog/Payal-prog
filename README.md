@@ -2,8 +2,8 @@
 
 AWS Certified Solutions Architect Associate | Cloud & DevOps Engineer 
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=FF9900&center=true&vCenter=true&repeat=false&width=780&lines=AWS+Certified+Solutions+Architect+%E2%80%93+Associate+%7C+AWS+Cloud+%26+DevOps+Engineer" alt="Typing SVG" />
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF9900&vCenter=true&width=680&lines=AWS+Certified+Solutions+Architect+%E2%80%93+Associate;AWS+Cloud+%26+DevOps+Engineer;Serverless+%7C+Terraform+%7C+Docker+%7C+CI%2FCD" alt="Typing SVG" />
 </p>
 
 Cloud and DevOps Engineer with **4+ years of production IT operations experience** and hands-on AWS cloud engineering expertise. I build event-driven serverless architectures, reproducible Infrastructure as Code (IaC), and automated CI/CD pipelines focused on security, scalability, and high availability.
@@ -22,7 +22,7 @@ Cloud and DevOps Engineer with **4+ years of production IT operations experience
 
 ---
 
-### Certifications & AWS Technical Credentials
+## Certifications & AWS Technical Credentials
 - 🏆 **AWS Certified Solutions Architect – Associate**
 - 🏆 **CompTIA A+** *(Previously Certified)*
 - 🎓 **Cisco Certified Network Associate (CCNA) Training**
