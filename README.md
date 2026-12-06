@@ -1,21 +1,39 @@
 # Hi, I'm Payal 👋
 
-AWS Certified Solutions Architect Associate | Cloud & DevOps Engineer | Automation Enthusiast
+AWS Certified Solutions Architect Associate | Cloud & DevOps Engineer 
 
-I am an IT professional with 4+ years of experience in technical support and systems operations, currently transitioning into Cloud and DevOps Engineering.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=FF9900&center=true&vCenter=true&repeat=false&width=780&lines=AWS+Certified+Solutions+Architect+%E2%80%93+Associate+%7C+AWS+Cloud+%26+DevOps+Engineer" alt="Typing SVG" />
+</p>
 
-My focus is on building production-style cloud infrastructure, CI/CD pipelines, infrastructure automation, monitoring solutions, and operational tooling using AWS, Terraform, Docker, GitHub Actions, Linux, and PowerShell.
+Cloud and DevOps Engineer with **4+ years of production IT operations experience** and hands-on AWS cloud engineering expertise. I build event-driven serverless architectures, reproducible Infrastructure as Code (IaC), and automated CI/CD pipelines focused on security, scalability, and high availability.
 
----
-
-## Certifications
-
-🏆 AWS Certified Solutions Architect – Associate
-
-🏆 CompTIA A+ (Previously Certified)
+- **Cloud & Serverless Architecture:** Designing resilient AWS workloads using Lambda, Step Functions (`waitForTaskToken`), DynamoDB (transactional writes), EventBridge, S3, Rekognition, API Gateway, IAM (least-privilege RBAC), VPC, and CloudWatch.
+- **DevOps, IaC & Automation:** Provisioning multi-environment infrastructure with Terraform and AWS SAM, containerizing workloads with Docker and Kubernetes, and automating deployments via GitHub Actions, Jenkins, Linux, and PowerShell.
+- **Production Operations Mindset:** Proven track record maintaining **99%+ uptime across 4,000+ live production systems** with automated telemetry alerting, incident triage, and disaster recovery.
 
 ---
 
+### Featured Cloud & DevOps Projects
+- **Smart Leave & Absence Management Engine:** Event-driven HR leave workflow using AWS Step Functions, Lambda, DynamoDB conditional transactions, EventBridge cron rules, and SES notifications.
+- **Attendly — Serverless Facial Recognition Attendance Pipeline:** Contactless biometric attendance system built with Amazon Rekognition, S3 pre-signed URLs (1-hour TTL expiration), Lambda, DynamoDB, and API Gateway.
+- **Smart Employee Onboarding & Identity Service:** Automated provisioning and stakeholder notification pipeline orchestrated with AWS Step Functions, Lambda, SNS, and SES.
+- **DevBoard — Containerized CI/CD & DevSecOps Pipeline:** Automated build, containerization, and security scanning workflow powered by Docker and GitHub Actions.
+
+---
+
+### Certifications & AWS Technical Credentials
+- 🏆 **AWS Certified Solutions Architect – Associate**
+- 🏆 **CompTIA A+** *(Previously Certified)*
+- 🎓 **Cisco Certified Network Associate (CCNA) Training**
+
+**AWS Partner & Technical Badges**
+- ☁️ **AWS Partner: Accreditation (Technical)**
+- ☁️ **AWS Partner: Migrating Workloads to AWS (Technical)**
+- ☁️ **AWS Partner: Cloud Economics Essentials**
+- ☁️ **AWS Technical Essentials**
+- 🤖 **AWS Partner: Generative AI on AWS (Technical)**
+- 🤖 **AWS Partner: Agentic AI Essentials**
 ## Technical Skills
 
 ### Cloud & Infrastructure
