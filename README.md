@@ -1,4 +1,4 @@
-# Hi, I'm Payal 👋
+# Hi, I'm Payal
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF9900&vCenter=true&width=680&lines=AWS+Certified+Solutions+Architect+%E2%80%93+Associate;AWS+Cloud+%26+DevOps+Engineer;Serverless+%7C+Terraform+%7C+Docker+%7C+CI%2FCD" alt="Typing SVG" />
