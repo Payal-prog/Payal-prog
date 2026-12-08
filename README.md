@@ -28,15 +28,15 @@ Today, I design event-driven serverless systems (`Lambda`, `Step Functions`, `Dy
 
 ### ⚡ Serverless & Event-Driven AWS Systems
 
-- **🆔 [Smart Employee Onboarding & Identity Service](https://github.com/Payal-prog)**  
+- **🆔 [DayOne — Smart Employee Onboarding & Identity Service](https://github.com/Payal-prog/dayone-onboarding-System)**  
   `AWS Step Functions` · `Amazon Cognito` · `AWS Lambda` · `DynamoDB` · `API Gateway` · `S3 (SSE)` · `SNS` · `SES`  
   End-to-end digital onboarding platform automating Cognito account provisioning, multi-stage Step Functions workflows (document collection, IT provisioning, policy sign-off), S3 server-side encrypted document validation, 24-hour SES reminder triggers, and a two-view S3 web portal.[cite: 4]
 
-- **📅 [Smart Leave & Absence Management Engine](https://github.com/Payal-prog)**  
+- **📅 [Smart Leave & Absence Management Engine](https://github.com/Payal-prog/smart-leave-absence-management-engine)**  
   `AWS Step Functions` · `AWS Lambda` · `DynamoDB Transactions` · `EventBridge` · `IAM (RBAC)` · `SES` · `GitHub Actions`  
   Event-driven HR leave orchestration engine using `waitForTaskToken` approvals, DynamoDB conditional transactions to prevent race conditions, multi-tier HR escalation, 48-hour timeout handling, and automated EventBridge carry-forward reporting.
 
-- **📸 [Attendly — Serverless Facial Recognition Attendance Pipeline](https://github.com/Payal-prog)**  
+- **📸 [Attendly — Serverless Facial Recognition Attendance Pipeline](https://github.com/Payal-prog/serverless-attendance-system)**  
   `Amazon Rekognition` · `AWS Lambda` · `S3 Pre-Signed URLs` · `DynamoDB` · `API Gateway` · `SES`  
   Contactless biometric attendance microservice matching employee face captures via Amazon Rekognition, enforcing privacy with 1-hour S3 TTL expiration rules, and generating automated weekly analytics reports.
 
@@ -44,23 +44,23 @@ Today, I design event-driven serverless systems (`Lambda`, `Step Functions`, `Dy
 
 ### 🏗️ Cloud Infrastructure, CI/CD & Automation
 
-- **☁️ [AWS Docker CI/CD Platform (DevBoard)](https://github.com/Payal-prog/devboard)**  
+- **☁️ [AWS Docker CI/CD Platform (DevBoard)](https://github.com/Payal-prog/aws-docker-cicd-platform)**  
   `Docker` · `GitHub Actions` · `Terraform` · `AWS ALB` · `Auto Scaling` · `DevSecOps`  
   Containerized CI/CD and DevSecOps delivery pipeline automating image builds, security scanning, and zero-downtime rolling deployments across AWS Application Load Balancers and Auto Scaling Groups.
 
-- **🔒 [Zero-Bastion Secure Private AWS Infrastructure](https://github.com/Payal-prog)**  
+- **🔒 [Zero-Bastion Secure Private AWS Infrastructure](https://github.com/Payal-prog/aws-secure-private-infrastructure)**  
   `Terraform` · `AWS VPC` · `Systems Manager (SSM)` · `VPC Endpoints` · `AWS KMS` · `VPC Flow Logs`  
   Hardened private AWS network architecture eliminating public SSH/bastion exposure via Session Manager, PrivateLink VPC Endpoints, KMS encryption at rest, and centralized CloudWatch/VPC Flow Log auditing.
 
-- **🌐 [Highly Available Multi-AZ AWS Web Architecture](https://github.com/Payal-prog)**  
+- **🌐 [Automated Multi-AZ AWS Architecture Using Terraform](https://github.com/Payal-prog/aws-high-availability-web-architecture)**  
   `Terraform` · `AWS VPC` · `NAT Gateway` · `Application Load Balancer` · `Launch Templates` · `Auto Scaling`  
   Fault-tolerant, Infrastructure-as-Code web tier spanning isolated public/private subnets across multiple Availability Zones with automated horizontal scaling and self-healing health checks.
 
-- **📊 [AWS Observability & Monitoring Platform](https://github.com/Payal-prog)**  
+- **📊 [AWS Observability & Monitoring Platform](https://github.com/Payal-prog/aws-observability-monitoring-platform)**  
   `Amazon CloudWatch` · `Amazon SNS` · `Log Insights` · `Telemetry Alerting`  
   Production-grade observability stack featuring custom CloudWatch metrics, real-time log analysis, threshold alarms, and automated SNS incident notifications.
 
-- **⚙️ [Enterprise Operations Automation Platform](https://github.com/Payal-prog)**  
+- **⚙️ [Enterprise Operations Automation Platform](https://github.com/Payal-prog/Enterprise-Operations-Automation-Platform)**  
   `C# (.NET / WinForms)` · `PowerShell` · `Microsoft Hyper-V` · `Linux` · `SSH`  
   Production desktop automation suite streamlining virtualized server provisioning, diagnostics, and operational workflows—cutting deployment timelines by 50%.
 
